@@ -1,0 +1,35 @@
+{
+    "best_model_name": "SVM",
+    "dataset_name": "Dataset_PesanWA_2.csv",
+    "dataset_rows_after_preparation": 3867,
+    "label_map": {
+        "non_manipulative": 0,
+        "manipulative": 1
+    },
+    "inverse_label_map": {
+        "0": "non_manipulative",
+        "1": "manipulative"
+    },
+    "text_column_used": "isi_pesan",
+    "stemming_active": false,
+    "confidence_display_cap": 98.0,
+    "preprocessing_note": "Gunakan fungsi clean_text yang sama pada FastAPI sebelum memanggil model.",
+    "split_method": "StratifiedGroupKFold dengan leak_signature dan challenge_test",
+    "selection_note": "SVM dipakai sebagai model final karena lolos gate evaluasi dan sesuai tujuan deployment.",
+    "final_metrics": {
+        "model": "SVM",
+        "test_accuracy": 0.9978858350951374,
+        "test_precision": 0.9983333333333333,
+        "test_recall": 0.9983333333333333,
+        "test_f1": 0.9983333333333333,
+        "external_hardcase_accuracy": 1.0,
+        "external_hardcase_f1": 1.0
+    },
+    "models_compared": [
+        "Naive Bayes",
+        "Logistic Regression",
+        "Random Forest",
+        "SVM",
+        "XGBoost"
+    ]
+}
